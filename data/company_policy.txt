@@ -1,0 +1,13 @@
+Test Employee Travel Policy
+
+Employees can book domestic flights up to $700 without manager approval.
+
+International flights require manager approval before booking.
+
+Hotel bookings are reimbursed up to $180 per night.
+
+Meal expenses are reimbursed up to $75 per day.
+
+Employees must submit receipts within 14 days after the trip.
+
+Rental cars require approval from the department manager.
