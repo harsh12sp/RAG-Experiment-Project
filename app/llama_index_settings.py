@@ -27,5 +27,5 @@ def configure_llama_index():
     Settings.llm = Ollama(
         model=LLM_MODEL,
         base_url=OLLAMA_BASE_URL,
-        request_timeout=180.0,
+        request_timeout=300.0,
     )

@@ -5,3 +5,5 @@ llama-index-embeddings-ollama==0.2.0
 llama-index-vector-stores-qdrant==0.2.17
 qdrant-client==1.13.3
 python-dotenv==1.0.1
+pypdf==4.2.0
+llama-index-readers-file==0.1.33
