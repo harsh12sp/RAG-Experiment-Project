@@ -10,7 +10,7 @@ __pycache__/
 .env
 
 # Local vector database
-qdrant_db/
+chroma_db/
 
 # VS Code optional
 .vscode/
